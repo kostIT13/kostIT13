@@ -51,9 +51,3 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
 
 ---
 
-### 📊 Stats
-
-<p align="left">
-  <img width="430" src="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&count_private=true&hide_rank=true&theme=radical&bg_color=0d1117" alt="GitHub stats" />
-  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kostIT13&layout=compact&card_width=300&theme=radical&bg_color=0d1117" alt="Top languages" />
-</p>
