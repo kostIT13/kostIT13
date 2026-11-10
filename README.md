@@ -1,8 +1,8 @@
-# Hi, I'm Konstantin Balandin 👋
+# Hi, I'm Konstantin Balandin 
 
 **AI/LLM application developer** — I build RAG systems, LLM agents and the Python backends that serve them.
 
-🎓 Novosibirsk State University (NSU) · 📍 Novosibirsk · 💬 Telegram [@jiikoool](https://t.me/jiikoool)
+🎓 Novosibirsk State University (NSU) · Novosibirsk · Telegram [@jiikoool](https://t.me/jiikoool)
 
 I take LLM projects past the demo stage: hybrid retrieval, evaluation, Docker, CI and observability included.
 
