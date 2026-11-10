@@ -1,10 +1,3 @@
-<!--- contribution graph snake --->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake.svg">
-</picture>
-
 # Hi, I'm Konstantin Balandin 👋
 
 **AI/LLM application developer** — I build RAG systems, LLM agents and the Python backends that serve them.
