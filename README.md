@@ -43,7 +43,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
 | :-- | :-- |
 | **Languages** | Python · C · C++ · TypeScript · SQL |
 | **LLM & Fine-tuning** | Transformers · PEFT · LoRA/QLoRA · Unsloth · Hugging Face · Ollama · OpenRouter |
-| **RAG & Agents** | LangChain · LangGraph · multi-agent systems · hybrid retrieval · BM25 · RRF · reranking |
+| **RAG & Agents** | LangChain · LangGraph · multi-agent systems · hybrid retrieval · BM25 · RRF · reranking · FastMCP|
 | **Vector stores** | Qdrant · ChromaDB · pgvector · Milvus · FAISS · sqlite-vec |
 | **Evaluation** | RAGAS · Arize Phoenix · LangFuse · MLflow |
 | **Backend** | FastAPI · SQLAlchemy · asyncpg · Alembic · REST APIs |
