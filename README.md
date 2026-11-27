@@ -1,4 +1,4 @@
-# Hi, I'm Konstantin Balandin 
+# Konstantin Balandin 
 
 **AI/LLM application developer** — I build RAG systems, LLM agents and the Python backends that serve them.
 
