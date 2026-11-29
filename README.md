@@ -35,19 +35,72 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
 
 ### 🛠 Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=dark" alt="core skills" />
-</p>
+<div align="center">
+  <sub>THE TOOLS I REACH FOR</sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=dark&perline=13" alt="Python, C, C++, TypeScript, JavaScript, PostgreSQL, Redis, FastAPI, React, Docker, Git, Linux, Nginx" />
+  <br />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</div>
 
-| Area | Tools |
-| :-- | :-- |
-| **Languages** | Python · C · C++ · TypeScript · SQL |
-| **LLM & Fine-tuning** | Transformers · PEFT · LoRA/QLoRA · Unsloth · Hugging Face · Ollama · OpenRouter |
-| **RAG & Agents** | LangChain · LangGraph · multi-agent systems · hybrid retrieval · BM25 · RRF · reranking |
-| **Vector stores** | Qdrant · ChromaDB · pgvector · Milvus · FAISS · sqlite-vec |
-| **Evaluation** | RAGAS · Arize Phoenix · LangFuse · MLflow |
-| **Backend** | FastAPI · SQLAlchemy · asyncpg · Alembic · REST APIs |
-| **Infra** | Docker · Docker Compose · Nginx · Linux · GitLab CI · Jenkins |
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 &nbsp; LLMs & FINE-TUNING</h4>
+      <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Transformers" />
+      <img src="https://img.shields.io/badge/PEFT-7B61FF?style=flat-square" alt="PEFT" />
+      <img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-8B5CF6?style=flat-square" alt="LoRA and QLoRA" />
+      <img src="https://img.shields.io/badge/Unsloth-FFB86B?style=flat-square" alt="Unsloth" />
+      <img src="https://img.shields.io/badge/Ollama-101010?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square" alt="OpenRouter" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔎 &nbsp; RETRIEVAL & AGENTS</h4>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/LangGraph-3B82F6?style=flat-square" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/Multi--agent%20systems-5B4BDB?style=flat-square" alt="Multi-agent systems" />
+      <img src="https://img.shields.io/badge/Hybrid%20retrieval-16A394?style=flat-square" alt="Hybrid retrieval" />
+      <img src="https://img.shields.io/badge/RAG-7657FF?style=flat-square" alt="RAG" />
+      <img src="https://img.shields.io/badge/BM25%20%2B%20RRF-16A394?style=flat-square" alt="BM25 and RRF" />
+      <img src="https://img.shields.io/badge/Reranking-0F766E?style=flat-square" alt="Reranking" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗄️ &nbsp; VECTOR SEARCH</h4>
+      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+      <img src="https://img.shields.io/badge/ChromaDB-F7F6F2?style=flat-square" alt="ChromaDB" />
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+      <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square" alt="Milvus" />
+      <img src="https://img.shields.io/badge/FAISS-1877F2?style=flat-square" alt="FAISS" />
+      <img src="https://img.shields.io/badge/sqlite--vec-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="sqlite-vec" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>📈 &nbsp; EVALUATION & OBSERVABILITY</h4>
+      <img src="https://img.shields.io/badge/RAGAS-7C3AED?style=flat-square" alt="RAGAS" />
+      <img src="https://img.shields.io/badge/Arize%20Phoenix-FF6B4A?style=flat-square" alt="Arize Phoenix" />
+      <img src="https://img.shields.io/badge/LangFuse-111827?style=flat-square" alt="LangFuse" />
+      <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>⚙️ &nbsp; BACKEND & DELIVERY</h4>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+      <img src="https://img.shields.io/badge/asyncpg-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="asyncpg" />
+      <img src="https://img.shields.io/badge/Alembic-333333?style=flat-square" alt="Alembic" />
+      <img src="https://img.shields.io/badge/REST%20APIs-16A394?style=flat-square" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111" alt="Linux" />
+      <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI" />
+      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+    </td>
+  </tr>
+</table>
 
 ---
 
