@@ -1,70 +1,77 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Konstantin Balandin — AI systems, built end to end" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg">
+  <img src="assets/profile-banner-light.svg" width="100%" alt="Konstantin Balandin — AI systems, from prototypes to production" />
+</picture>
 
 <br />
 
-<a href="https://t.me/jiikoool"><img src="https://img.shields.io/badge/LET'S_TALK-@jiikoool-111827?style=for-the-badge&logo=telegram&logoColor=white&labelColor=7657FF" alt="Telegram @jiikoool" /></a>
+<a href="https://t.me/jiikoool"><img src="https://img.shields.io/badge/LET'S_BUILD-@jiikoool-7657FF?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @jiikoool" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/BASED_IN-Novosibirsk-111827?style=for-the-badge&labelColor=16B8A6" alt="Based in Novosibirsk" />
+<img src="https://img.shields.io/badge/BASED_IN-Novosibirsk-16B8A6?style=for-the-badge" alt="Based in Novosibirsk" />
 &nbsp;
-<img src="https://img.shields.io/badge/FOCUS-RAG_%2B_AGENTS-111827?style=for-the-badge&labelColor=FF795B" alt="Focus: RAG and agents" />
+<img src="https://img.shields.io/badge/CURRENTLY-Shipping_AI-FF795B?style=for-the-badge" alt="Currently shipping AI" />
 
 <br /><br />
 
-[**Projects**](#-selected-projects) &nbsp; ✳ &nbsp; [**Hackathons**](#-hackathon-lab) &nbsp; ✳ &nbsp; [**Stack**](#-toolkit) &nbsp; ✳ &nbsp; [**Activity**](#-on-github)
+<a href="#-what-i-build">What I build</a> &nbsp;·&nbsp;
+<a href="#-selected-work">Selected work</a> &nbsp;·&nbsp;
+<a href="#-hackathon-lab">Hackathon lab</a> &nbsp;·&nbsp;
+<a href="#-toolbox">Toolbox</a>
 
 </div>
 
 <br />
 
-## I make language models useful in real workflows.
+## ✳ What I build
 
-I'm **Konstantin Balandin** — an AI/LLM application developer and **Novosibirsk State University** student. I build the complete path around a model: document ingestion, retrieval, agent workflows, evaluation, APIs, and deployment.
+I'm **Konstantin Balandin**, an AI/LLM application developer and **Novosibirsk State University** student. I turn language models into useful software: from document ingestion and hybrid retrieval to agent workflows, evaluation, APIs, and deployment.
 
-The goal is simple: grounded answers, traceable results, and systems people can actually use.
+I care about systems that can show their sources, handle messy real-world inputs, and keep working beyond the demo.
 
-<div align="center">
-  <img src="assets/llm-workflow.svg" width="100%" alt="A practical LLM workflow: source material, hybrid retrieval, agent, evaluation, and deployed API" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/llm-workflow.svg">
+  <img src="assets/llm-workflow-light.svg" width="100%" alt="AI application workflow: source documents, hybrid retrieval, agent tools, evaluation, and deployment" />
+</picture>
 
-## ✳ Selected projects
+## ◈ Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⌁ &nbsp; <a href="https://github.com/kostIT13/end-to-end-LLM-application">End-to-end LLM application</a></h3>
-      <p>A production-minded RAG service with hybrid dense + BM25 search, RRF fusion, reranking, citation verification, streaming, and prompt-injection protection.</p>
-      <p><sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; PGVECTOR &nbsp;·&nbsp; DOCKER</sub></p>
+      <h3>01 / <a href="https://github.com/kostIT13/end-to-end-LLM-application">End-to-end LLM application</a></h3>
+      <p>Production-minded RAG API with hybrid dense and BM25 search, RRF fusion, reranking, citation verification, streaming, and prompt-injection protection.</p>
+      <sub>PYTHON · FASTAPI · PGVECTOR · DOCKER</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>▦ &nbsp; <a href="https://github.com/kostIT13/EVRAZ_ExcelAgent">EVRAZ Excel Agent</a></h3>
-      <p>A LangGraph agent for asking questions about spreadsheet data, backed by retrieval and SQL tools.</p>
-      <p><sub>PYTHON &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; SQL</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>▤ &nbsp; <a href="https://github.com/kostIT13/DocuWeave">DocuWeave</a></h3>
-      <p>A document workspace combining RAG with a LangGraph agent.</p>
-      <p><sub>REACT &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; CHROMADB &nbsp;·&nbsp; OLLAMA</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ &nbsp; <a href="https://github.com/kostIT13/CorpKnow-AI">CorpKnow-AI</a></h3>
-      <p>Corporate knowledge assistant with document upload, vector search, and authentication. <a href="https://corpknow-ai.vercel.app">Open live demo ↗</a></p>
-      <p><sub>RAG &nbsp;·&nbsp; VECTOR SEARCH &nbsp;·&nbsp; WEB APP</sub></p>
+      <h3>02 / <a href="https://github.com/kostIT13/EVRAZ_ExcelAgent">EVRAZ Excel Agent</a></h3>
+      <p>LangGraph agent that answers questions about spreadsheet data with retrieval and SQL tools.</p>
+      <sub>PYTHON · LANGGRAPH · SQL</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>◎ &nbsp; <a href="https://github.com/kostIT13/AI-system-for-screening-candidates">Candidate screening AI</a></h3>
+      <h3>03 / <a href="https://github.com/kostIT13/DocuWeave">DocuWeave</a></h3>
+      <p>Document workspace combining retrieval-augmented generation with a LangGraph agent.</p>
+      <sub>REACT · FASTAPI · CHROMADB · OLLAMA</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / <a href="https://github.com/kostIT13/CorpKnow-AI">CorpKnow-AI</a></h3>
+      <p>Corporate knowledge assistant with document upload, vector search, and authentication. <a href="https://corpknow-ai.vercel.app">Try the live demo ↗</a></p>
+      <sub>RAG · VECTOR SEARCH · WEB APP</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 / <a href="https://github.com/kostIT13/AI-system-for-screening-candidates">Candidate screening AI</a></h3>
       <p>Candidate screening system with a QLoRA fine-tuned Llama model served through FastAPI.</p>
-      <p><sub>LLAMA &nbsp;·&nbsp; QLORA &nbsp;·&nbsp; FASTAPI</sub></p>
+      <sub>LLAMA · QLORA · FASTAPI</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>◌ &nbsp; <a href="https://github.com/kostIT13/Fine-tuning_LLM">Fine-tuning LLM</a></h3>
+      <h3>06 / <a href="https://github.com/kostIT13/Fine-tuning_LLM">Fine-tuning LLM</a></h3>
       <p>Llama 3 fine-tuning on a T4, covering the training and evaluation loop.</p>
-      <p><sub>UNSLOTH &nbsp;·&nbsp; QLORA &nbsp;·&nbsp; HUGGING FACE</sub></p>
+      <sub>UNSLOTH · QLORA · HUGGING FACE</sub>
     </td>
   </tr>
 </table>
@@ -73,59 +80,55 @@ The goal is simple: grounded answers, traceable results, and systems people can 
   <summary><b>More projects & coursework</b></summary>
   <br />
 
-  - [miniGit](https://github.com/kostIT13/miniGit) — version control system implemented from scratch in pure C.
+  - [miniGit](https://github.com/kostIT13/miniGit) — version control from scratch in pure C.
   - [C++ OOP coursework](https://github.com/kostIT13/25946-BalandinKN-oop-nsu) · [Operating systems in C](https://github.com/kostIT13/OS_25946) · [Snake in x86 Assembly](https://github.com/kostIT13/snakeGame-cdm8) · [CI/CD examples](https://github.com/kostIT13/CI-CD-pipelines-example)
 </details>
 
-## ✳ Hackathon lab
+## ⚡ Hackathon lab
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 &nbsp;·&nbsp; MTS TRUE TECH HACK 2026 &nbsp;·&nbsp; TEAM BOGOMOL</sub>
-      <h3><a href="https://github.com/kostIT13/LocalScript_solution_mts_true_techhack">LocalScript AI ↗</a></h3>
-      <p>An offline agent that turns a natural-language task into validated Lua 5.5 code. Qwen2.5-Coder runs through Ollama; RAG finds relevant context; sandboxed execution checks the result.</p>
-      <sub>LOCAL INFERENCE &nbsp;·&nbsp; RAG &nbsp;·&nbsp; SANDBOX</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 &nbsp;·&nbsp; TS HACK &nbsp;·&nbsp; GIGACOWORK / SBER CASE</sub>
-      <h3><a href="https://github.com/kostIT13/ai-agent-create-educational-programs">AI agent for educational programs ↗</a></h3>
-      <p>Builds a course kit — DOCX, slides, and tests — from a methodologist's brief, using a shared course graph and RAG-based verification.</p>
-      <sub>AGENT WORKFLOW &nbsp;·&nbsp; KNOWLEDGE GRAPH &nbsp;·&nbsp; RAG</sub>
-    </td>
-  </tr>
-</table>
+| Project | What it does | Build notes |
+|:--|:--|:--|
+| [LocalScript AI ↗](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) · MTS TRUE TECH HACK 2026, Team Bogomol | Offline agent turns a natural-language task into validated Lua 5.5 code. Qwen2.5-Coder runs through Ollama, RAG finds context, and sandboxed execution checks the result. | LOCAL INFERENCE · RAG · SANDBOX |
+| [AI agent for educational programs ↗](https://github.com/kostIT13/ai-agent-create-educational-programs) · TS HACK, Sber case | Creates a course kit — DOCX, slides, and tests — from a methodologist's brief, using a shared course graph and RAG-based verification. | AGENT WORKFLOW · KNOWLEDGE GRAPH · RAG |
 
-## ✳ Toolkit
+## 🧰 Toolbox
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=dark" alt="Python, C++, TypeScript, JavaScript, PostgreSQL, Redis, FastAPI, React, Docker, Git, Linux, Nginx" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=dark">
+    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=light" alt="Python, C++, TypeScript, JavaScript, PostgreSQL, Redis, FastAPI, React, Docker, Git, Linux, Nginx" />
+  </picture>
 </div>
-
-<div align="center">
 
 | **LLMs & tuning** | **Retrieval & agents** | **Production** |
 |:--|:--|:--|
 | Transformers · PEFT · LoRA/QLoRA · Unsloth · Ollama · OpenRouter | LangChain · LangGraph · FastMCP · BM25 · RRF · reranking · Qdrant · ChromaDB · pgvector | FastAPI · SQLAlchemy · PostgreSQL · Docker · Nginx · Linux · GitLab CI · Jenkins |
 
-</div>
+<p align="center"><sub>EVALUATION · RAGAS · ARIZE PHOENIX · LANGFUSE · MLFLOW</sub></p>
 
-<p align="center"><sub>EVALUATION &nbsp;·&nbsp; RAGAS &nbsp;·&nbsp; ARIZE PHOENIX &nbsp;·&nbsp; LANGFUSE &nbsp;·&nbsp; MLFLOW</sub></p>
-
-## ✳ On GitHub
+## 📈 GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=7657FF&icon_color=16B8A6&text_color=c9d1d9" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kostIT13&layout=compact&theme=transparent&hide_border=true&title_color=7657FF&text_color=c9d1d9" height="165" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=AA9BFF&icon_color=53D7C4&text_color=c9d1d9">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=6548D8&icon_color=078B79&text_color=354052" alt="GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kostIT13&layout=compact&theme=transparent&hide_border=true&title_color=AA9BFF&text_color=c9d1d9">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kostIT13&layout=compact&theme=transparent&hide_border=true&title_color=6548D8&text_color=354052" alt="Most used languages" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake-dark.svg" alt="Animated contribution graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/kostIT13/kostIT13/output/github-snake.svg" width="100%" alt="Animated contribution graph" />
+  </picture>
 </div>
 
 <div align="center">
   <br />
-  <a href="https://t.me/jiikoool"><img src="https://img.shields.io/badge/BUILD_SOMETHING-@jiikoool-7657FF?style=for-the-badge&logo=telegram&logoColor=white" alt="Let's build something — Telegram" /></a>
+  <a href="https://t.me/jiikoool"><img src="https://img.shields.io/badge/HAVE_A_PROJECT%3F-Let's_talk-7657FF?style=for-the-badge&logo=telegram&logoColor=white" alt="Have a project? Let's talk on Telegram" /></a>
   <br /><br />
-  <sub>Novosibirsk State University &nbsp;·&nbsp; Novosibirsk</sub>
+  <sub>Novosibirsk State University · Novosibirsk</sub>
 </div>
