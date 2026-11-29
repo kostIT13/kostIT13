@@ -1,27 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
   <defs>
-    <linearGradient id="background" x1="54" y1="0" x2="1140" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#0E1020"/><stop offset=".58" stop-color="#16152B"/><stop offset="1" stop-color="#261B2A"/></linearGradient>
-    <linearGradient id="ribbon" x1="180" y1="90" x2="1040" y2="275" gradientUnits="userSpaceOnUse"><stop stop-color="#9A83FF"/><stop offset=".55" stop-color="#6C4CF1"/><stop offset="1" stop-color="#FF7A59"/></linearGradient>
-    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(-220 275 -340 -272 1050 15)" gradientUnits="userSpaceOnUse"><stop stop-color="#FF7A59" stop-opacity=".24"/><stop offset="1" stop-color="#FF7A59" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#D7D3EA" fill-opacity=".17"/></pattern>
-    <filter id="blur" x="640" y="-180" width="730" height="690" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="52"/></filter>
+    <linearGradient id="bg" x1="70" y1="0" x2="1160" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#101221"/><stop offset=".54" stop-color="#17162E"/><stop offset="1" stop-color="#092421"/></linearGradient>
+    <linearGradient id="stroke" x1="215" y1="70" x2="1065" y2="315" gradientUnits="userSpaceOnUse"><stop stop-color="#A18BFF"/><stop offset=".52" stop-color="#53D7C4"/><stop offset="1" stop-color="#D9FA72"/></linearGradient>
+    <radialGradient id="wash" cx="0" cy="0" r="1" gradientTransform="matrix(-330 274 -321 -387 1032 41)" gradientUnits="userSpaceOnUse"><stop stop-color="#13B89F" stop-opacity=".31"/><stop offset="1" stop-color="#13B89F" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#CED3FF" fill-opacity=".2"/></pattern>
+    <filter id="blur" x="663" y="-170" width="737" height="700" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="52"/></filter>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
-  <ellipse cx="1010" cy="95" rx="235" ry="198" fill="#FF7A59" fill-opacity=".15" filter="url(#blur)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#light)"/>
-  <rect x="725" width="475" height="360" fill="url(#dots)" opacity=".48"/>
-  <path d="M850 359c57-50 72-112 121-163 46-48 105-61 229-62" stroke="url(#ribbon)" stroke-opacity=".72" stroke-width="2"/>
-  <path d="M817 359c72-66 90-142 153-203 55-54 119-72 230-73" stroke="url(#ribbon)" stroke-opacity=".4" stroke-width="1.5"/>
-  <path d="M782 359c88-82 111-175 186-245 59-55 137-79 232-80" stroke="url(#ribbon)" stroke-opacity=".2"/>
-  <circle cx="1000" cy="170" r="76" stroke="url(#ribbon)" stroke-opacity=".46"/>
-  <circle cx="1000" cy="170" r="58" stroke="url(#ribbon)" stroke-opacity=".3"/>
-  <path d="M979 145h42v8h-33v9h27v8h-27v10h33v8h-42z" fill="#F5F1FF"/>
-  <circle cx="1055" cy="110" r="4" fill="#FF9B79"/><circle cx="943" cy="232" r="3" fill="#A995FF"/>
-  <text x="74" y="74" fill="#A99AFF" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">ENGINEERING FOR INTELLIGENCE</text>
-  <text x="70" y="151" fill="#F7F5FC" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.7">Konstantin Balandin</text>
-  <text x="74" y="195" fill="#D1CDDF" font-family="Segoe UI,Arial,sans-serif" font-size="21">AI / LLM application developer</text>
-  <path d="M74 224h56" stroke="url(#ribbon)" stroke-width="3" stroke-linecap="round"/>
-  <text x="74" y="263" fill="#B0AFC2" font-family="Segoe UI,Arial,sans-serif" font-size="16">Retrieval. Agents. Systems that work.</text>
-  <text x="74" y="302" fill="#77758D" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1.1">NOVOSIBIRSK STATE UNIVERSITY · NOVOSIBIRSK</text>
-  <rect x=".75" y=".75" width="1198.5" height="358.5" rx="23.25" stroke="#C4B5FD" stroke-opacity=".2" stroke-width="1.5"/>
+  <rect width="1200" height="390" rx="26" fill="url(#bg)"/>
+  <ellipse cx="1010" cy="117" rx="238" ry="205" fill="#23CDB4" fill-opacity=".18" filter="url(#blur)"/>
+  <rect width="1200" height="390" rx="26" fill="url(#wash)"/>
+  <path d="M745 0h455v390H745z" fill="url(#dots)" opacity=".5"/>
+  <path d="M765 367c96-68 126-153 214-217 65-47 133-57 221-52" stroke="url(#stroke)" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M727 387c111-87 147-189 246-263 74-55 144-68 236-61" stroke="url(#stroke)" stroke-opacity=".35" stroke-width="1.5"/>
+  <path d="M851 390c66-47 89-101 150-143 57-39 118-47 209-39" stroke="url(#stroke)" stroke-opacity=".28"/>
+  <g transform="translate(1001 171)">
+    <circle r="79" stroke="url(#stroke)" stroke-opacity=".22"/><circle r="63" stroke="url(#stroke)" stroke-opacity=".42"/><circle r="48" stroke="url(#stroke)" stroke-opacity=".72"/>
+    <path d="M-23-26h46v9h-35v10h28v9h-28v12h35v9h-46z" fill="#E8F4F0"/>
+    <path d="M62-44h110M73 0h100M58 46h115" stroke="url(#stroke)" stroke-opacity=".48"/>
+    <circle cx="171" cy="-44" r="4" fill="#D9FA72"/><circle cx="173" cy="0" r="4" fill="#53D7C4"/><circle cx="173" cy="46" r="4" fill="#A18BFF"/>
+  </g>
+  <text x="77" y="77" fill="#AA9BFF" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">AI SYSTEMS · RAG · AGENTS</text>
+  <text x="72" y="158" fill="#F6F6FB" font-family="Segoe UI,Arial,sans-serif" font-size="51" font-weight="700" letter-spacing="-1.7">Konstantin Balandin</text>
+  <text x="78" y="204" fill="#D0D1E2" font-family="Segoe UI,Arial,sans-serif" font-size="21">AI / LLM application developer</text>
+  <path d="M78 236h60" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round"/>
+  <text x="78" y="279" fill="#B3B6C9" font-family="Segoe UI,Arial,sans-serif" font-size="17">From raw documents to reliable AI products.</text>
+  <text x="78" y="324" fill="#777D96" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1.1">NOVOSIBIRSK STATE UNIVERSITY · NOVOSIBIRSK</text>
+  <rect x=".75" y=".75" width="1198.5" height="388.5" rx="25.25" stroke="#D7D1FF" stroke-opacity=".21" stroke-width="1.5"/>
 </svg>
