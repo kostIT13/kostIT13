@@ -91,7 +91,7 @@ I'm **Konstantin Balandin**, an AI/LLM application developer and student at **No
 |:--|:--|
 | **Languages** | Python · C · C++ · TypeScript · SQL |
 | **LLMs & fine-tuning** | Transformers · PEFT · LoRA/QLoRA · Unsloth · Hugging Face · Ollama · OpenRouter |
-| **RAG & agents** | LangChain · LangGraph · multi-agent systems · hybrid retrieval · BM25 · RRF · reranking |
+| **RAG & agents** | LangChain · LangGraph · multi-agent systems · hybrid retrieval · BM25 · RRF · reranking · FastMCP |
 | **Vector stores** | Qdrant · ChromaDB · pgvector · Milvus · FAISS · sqlite-vec |
 | **Evaluation** | RAGAS · Arize Phoenix · LangFuse · MLflow |
 | **Backend & infra** | FastAPI · SQLAlchemy · asyncpg · Alembic · REST APIs · Docker · Nginx · Linux · GitLab CI · Jenkins |
