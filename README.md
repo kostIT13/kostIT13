@@ -14,7 +14,7 @@ I take LLM projects past the demo stage: hybrid retrieval, evaluation, Docker, C
 | :-- | :-- | :-- | :-- |
 | **MTS True Tech Hack 2026** · team *bogomol* | **LocalScript AI** — offline agent that turns a natural-language task into validated **Lua 5.5** code: Qwen2.5-Coder via Ollama + RAG + sandboxed execution. | [`LocalScript_solution_mts_true_techhack`](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) | Участие |
 | **TS Hack** · case by GigaCowork (Sber), customer: Academy of Digital Development | **AI agent for educational programs** — designs a full course kit (DOCX, PPTX, tests) from a methodologist's brief on a single course graph with traceable competencies and RAG-based verification. | [`ai-agent-create-educational-programs`](https://github.com/kostIT13/ai-agent-create-educational-programs) | Участие |
-| [**ИИкузница 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | Онлайн-хакатон: 48-часовой спринт по созданию ИИ-агентов для реальных бизнес-задач. | — | Участие |
+| [**ИИкузница 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | Онлайн-хакатон: 48-часовой спринт по созданию ИИ-агентов для реальных бизнес-задач. | [`iikuznica-hackathon-ai-agent-knowladge`](https://github.com/kostIT13/iikuznica-hackathon-ai-agent-knowladge) | Участие |
 
 ---
 
