@@ -12,9 +12,9 @@ I take LLM projects past the demo stage: hybrid retrieval, evaluation, Docker, C
 
 | Event | Project | Repo | Result |
 | :-- | :-- | :-- | :-- |
-| **MTS True Tech Hack 2026** · team *bogomol* | **LocalScript AI** — offline agent that turns a natural-language task into validated **Lua 5.5** code: Qwen2.5-Coder via Ollama + RAG + sandboxed execution. | [`LocalScript_solution_mts_true_techhack`](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) | Участие |
-| **TS Hack** · case by GigaCowork (Sber), customer: Academy of Digital Development | **AI agent for educational programs** — designs a full course kit (DOCX, PPTX, tests) from a methodologist's brief on a single course graph with traceable competencies and RAG-based verification. | [`ai-agent-create-educational-programs`](https://github.com/kostIT13/ai-agent-create-educational-programs) | Участие |
-| [**ИИкузница 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | **ИИ Кузница** — корпоративный агент по внутренним документам: ищет ответы с цитатами, учитывает права доступа и версии документов. Хакатонный MVP на синтетических данных. | [`iikuznica-hackathon-ai-agent-knowladge`](https://github.com/kostIT13/iikuznica-hackathon-ai-agent-knowladge) | Участие |
+| **MTS True Tech Hack 2026** · team *bogomol* | **LocalScript AI** — offline agent that turns a natural-language task into validated **Lua 5.5** code: Qwen2.5-Coder via Ollama + RAG + sandboxed execution. | [`LocalScript_solution_mts_true_techhack`](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) | Participation |
+| **TS Hack** · case by GigaCowork (Sber), customer: Academy of Digital Development | **AI agent for educational programs** — designs a full course kit (DOCX, PPTX, tests) from a methodologist's brief on a single course graph with traceable competencies and RAG-based verification. | [`ai-agent-create-educational-programs`](https://github.com/kostIT13/ai-agent-create-educational-programs) | Participation |
+| [**AI Kuznitsa 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | **AI Kuznitsa** — a corporate knowledge agent that answers questions from internal documents with citations while respecting access permissions and document versions. Hackathon MVP built on synthetic data. | [`iikuznica-hackathon-ai-agent-knowladge`](https://github.com/kostIT13/iikuznica-hackathon-ai-agent-knowladge) | Participation |
 
 ---
 
