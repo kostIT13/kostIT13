@@ -1,43 +1,45 @@
-# Konstantin Balandin 
+# Привет, я Константин Баландин 👋
 
-**AI/LLM application developer** — I build RAG systems, LLM agents and the Python backends that serve them.
+🌐 [English version](README.en.md)
 
-🎓 Novosibirsk State University (NSU) · 📍 Novosibirsk · 💬 Telegram [@jiikoool](https://t.me/jiikoool)
+**Разработчик AI/LLM-приложений** — создаю RAG-системы, LLM-агентов и Python-бэкенды для них.
 
-I take LLM projects past the demo stage: hybrid retrieval, evaluation, Docker, CI and observability included.
+🎓 Новосибирский государственный университет (НГУ) · 📍 Новосибирск · 💬 Telegram [@jiikoool](https://t.me/jiikoool)
+
+Довожу LLM-проекты дальше демо: гибридный поиск, оценка качества, Docker, CI и наблюдаемость.
 
 ---
 
-### 🏆 Hackathons
+### 🏆 Хакатоны
 
-| Event | Project | Repo | Result |
+| Хакатон | Проект | Репозиторий | Результат |
 | :-- | :-- | :-- | :-- |
-| **MTS True Tech Hack 2026** · team *bogomol* | **LocalScript AI** — offline agent that turns a natural-language task into validated **Lua 5.5** code: Qwen2.5-Coder via Ollama + RAG + sandboxed execution. | [`LocalScript_solution_mts_true_techhack`](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) | Participation |
-| **TS Hack** · case by GigaCowork (Sber), customer: Academy of Digital Development | **AI agent for educational programs** — designs a full course kit (DOCX, PPTX, tests) from a methodologist's brief on a single course graph with traceable competencies and RAG-based verification. | [`ai-agent-create-educational-programs`](https://github.com/kostIT13/ai-agent-create-educational-programs) | Participation |
-| [**AI Kuznitsa 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | **AI Kuznitsa** — a corporate knowledge agent that answers questions from internal documents with citations while respecting access permissions and document versions. Hackathon MVP built on synthetic data. | [`iikuznica-hackathon-ai-agent-knowladge`](https://github.com/kostIT13/iikuznica-hackathon-ai-agent-knowladge) | Participation |
+| **MTS True Tech Hack 2026** · команда *bogomol* | **LocalScript AI** — офлайн-агент, который превращает задачу на естественном языке в проверенный код на **Lua 5.5**: Qwen2.5-Coder через Ollama, RAG и выполнение в песочнице. | [`LocalScript_solution_mts_true_techhack`](https://github.com/kostIT13/LocalScript_solution_mts_true_techhack) | Участие |
+| **TS Hack** · кейс от GigaCowork (Сбер), заказчик — Академия цифрового развития | **AI agent for educational programs** — создаёт полный комплект материалов курса (DOCX, PPTX, тесты) по брифу методиста, используя общий граф курса и проверку на основе RAG. | [`ai-agent-create-educational-programs`](https://github.com/kostIT13/ai-agent-create-educational-programs) | Участие |
+| [**ИИкузница 2026**](https://xn--80ancabkw0c4a.xn--p1ai/) · Softline | **ИИ Кузница** — корпоративный агент по внутренним документам: ищет ответы с цитатами и учитывает права доступа и версии документов. Хакатонный MVP на синтетических данных. | [`iikuznica-hackathon-ai-agent-knowladge`](https://github.com/kostIT13/iikuznica-hackathon-ai-agent-knowladge) | Участие |
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Избранные проекты
 
-| Project | What it does |
+| Проект | Что делает |
 | :-- | :-- |
-| [`end-to-end-LLM-application`](https://github.com/kostIT13/end-to-end-LLM-application) | Production-ready RAG service: hybrid retrieval (dense + BM25) with RRF fusion, LLM reranking, citation verification, streaming, prompt-injection protection. FastAPI · pgvector/HNSW · Docker · Nginx. |
-| [`EVRAZ_ExcelAgent`](https://github.com/kostIT13/EVRAZ_ExcelAgent) | LangGraph agent that works with Excel spreadsheets for Evraz — retrieval over data plus SQL tooling. |
-| [`DocuWeave`](https://github.com/kostIT13/DocuWeave) | Document workspace with RAG and a LangGraph agent. React · FastAPI · ChromaDB · Ollama · PostgreSQL. |
-| [`CorpKnow-AI`](https://github.com/kostIT13/CorpKnow-AI) · [demo](https://corpknow-ai.vercel.app) | Corporate knowledge assistant with document upload, vector search and auth. |
-| [`AI-system-for-screening-candidates`](https://github.com/kostIT13/AI-system-for-screening-candidates) | Candidate screening system with a QLoRA fine-tuned Llama model behind a FastAPI service. |
-| [`Fine-tuning_LLM`](https://github.com/kostIT13/Fine-tuning_LLM) | Llama 3 fine-tuning with Unsloth/QLoRA on a T4 — the full training and evaluation loop. |
-| [`miniGit`](https://github.com/kostIT13/miniGit) | Version control system implemented from scratch in pure C. |
+| [`end-to-end-LLM-application`](https://github.com/kostIT13/end-to-end-LLM-application) | Готовый к развёртыванию RAG-сервис: гибридный поиск (dense + BM25), слияние результатов через RRF, переранжирование LLM, проверка цитат, потоковая выдача и защита от prompt injection. FastAPI · pgvector/HNSW · Docker · Nginx. |
+| [`EVRAZ_ExcelAgent`](https://github.com/kostIT13/EVRAZ_ExcelAgent) | Агент на LangGraph для работы с таблицами Evraz: поиск по данным и SQL-инструменты. |
+| [`DocuWeave`](https://github.com/kostIT13/DocuWeave) | Рабочее пространство для документов с RAG и агентом на LangGraph. React · FastAPI · ChromaDB · Ollama · PostgreSQL. |
+| [`CorpKnow-AI`](https://github.com/kostIT13/CorpKnow-AI) · [демо](https://corpknow-ai.vercel.app) | Корпоративный помощник по базе знаний: загрузка документов, векторный поиск и авторизация. |
+| [`AI-system-for-screening-candidates`](https://github.com/kostIT13/AI-system-for-screening-candidates) | Система отбора кандидатов с дообученной через QLoRA моделью Llama и сервисом на FastAPI. |
+| [`Fine-tuning_LLM`](https://github.com/kostIT13/Fine-tuning_LLM) | Дообучение Llama 3 на T4 с Unsloth/QLoRA: полный цикл обучения и оценки. |
+| [`miniGit`](https://github.com/kostIT13/miniGit) | Система контроля версий, реализованная с нуля на чистом C. |
 
-Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/kostIT13/25946-BalandinKN-oop-nsu) (C++ OOP), [`OS_25946`](https://github.com/kostIT13/OS_25946) (C, OS), [`snakeGame-cdm8`](https://github.com/kostIT13/snakeGame-cdm8) (x86 Assembly), [`CI-CD-pipelines-example`](https://github.com/kostIT13/CI-CD-pipelines-example) (GitLab CI · Jenkins).
+Учебные и низкоуровневые проекты: [`25946-BalandinKN-oop-nsu`](https://github.com/kostIT13/25946-BalandinKN-oop-nsu) (ООП на C++), [`OS_25946`](https://github.com/kostIT13/OS_25946) (ОС на C), [`snakeGame-cdm8`](https://github.com/kostIT13/snakeGame-cdm8) (x86 Assembly), [`CI-CD-pipelines-example`](https://github.com/kostIT13/CI-CD-pipelines-example) (GitLab CI · Jenkins).
 
 ---
 
-### 🛠 Tech stack
+### 🛠 Технологический стек
 
 <div align="center">
-  <sub>THE TOOLS I REACH FOR</sub><br /><br />
+  <sub>МОИ ИНСТРУМЕНТЫ</sub><br /><br />
   <img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,postgres,redis,fastapi,react,docker,git,linux,nginx&theme=dark&perline=13" alt="Python, C, C++, TypeScript, JavaScript, PostgreSQL, Redis, FastAPI, React, Docker, Git, Linux, Nginx" />
   <br />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
@@ -48,7 +50,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 &nbsp; LLMs & FINE-TUNING</h4>
+      <h4>🧠 &nbsp; LLM И ДООБУЧЕНИЕ</h4>
       <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=000" alt="Transformers" />
       <img src="https://img.shields.io/badge/PEFT-7B61FF?style=flat-square" alt="PEFT" />
       <img src="https://img.shields.io/badge/LoRA%20%2F%20QLoRA-8B5CF6?style=flat-square" alt="LoRA and QLoRA" />
@@ -57,7 +59,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
       <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square" alt="OpenRouter" />
     </td>
     <td width="50%" valign="top">
-      <h4>🔎 &nbsp; RETRIEVAL & AGENTS</h4>
+      <h4>🔎 &nbsp; ПОИСК И АГЕНТЫ</h4>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
       <img src="https://img.shields.io/badge/LangGraph-3B82F6?style=flat-square" alt="LangGraph" />
       <img src="https://img.shields.io/badge/Multi--agent%20systems-5B4BDB?style=flat-square" alt="Multi-agent systems" />
@@ -69,7 +71,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🗄️ &nbsp; VECTOR SEARCH</h4>
+      <h4>🗄️ &nbsp; ВЕКТОРНЫЙ ПОИСК</h4>
       <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
       <img src="https://img.shields.io/badge/ChromaDB-F7F6F2?style=flat-square" alt="ChromaDB" />
       <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
@@ -78,7 +80,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
       <img src="https://img.shields.io/badge/sqlite--vec-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="sqlite-vec" />
     </td>
     <td width="50%" valign="top">
-      <h4>📈 &nbsp; EVALUATION & OBSERVABILITY</h4>
+      <h4>📈 &nbsp; ОЦЕНКА И НАБЛЮДАЕМОСТЬ</h4>
       <img src="https://img.shields.io/badge/RAGAS-7C3AED?style=flat-square" alt="RAGAS" />
       <img src="https://img.shields.io/badge/Arize%20Phoenix-FF6B4A?style=flat-square" alt="Arize Phoenix" />
       <img src="https://img.shields.io/badge/LangFuse-111827?style=flat-square" alt="LangFuse" />
@@ -87,7 +89,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>⚙️ &nbsp; BACKEND & DELIVERY</h4>
+      <h4>⚙️ &nbsp; БЭКЕНД И ДЕПЛОЙ</h4>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
       <img src="https://img.shields.io/badge/asyncpg-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="asyncpg" />
@@ -105,7 +107,7 @@ Coursework and low-level work: [`25946-BalandinKN-oop-nsu`](https://github.com/k
 
 ---
 
-### 📊 Stats
+### 📊 Статистика
 
 <p align="left">
   <img width="430" src="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&count_private=true&hide_rank=true&theme=radical&bg_color=0d1117" alt="GitHub stats" />
