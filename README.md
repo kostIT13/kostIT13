@@ -1,16 +1,16 @@
 # Константин Баландин
 
-🌐 [English version](README.en.md)
+[English version](README.en.md)
 
 **Разработчик AI/LLM-приложений** — создаю RAG-системы, LLM-агентов и Python-бэкенды для них.
 
-🎓 Новосибирский государственный университет (НГУ) · 📍 Новосибирск · 💬 Telegram [@jiikoool](https://t.me/jiikoool)
+Новосибирский государственный университет (НГУ) · Новосибирск · Telegram [@jiikoool](https://t.me/jiikoool)
 
 Довожу LLM-проекты дальше демо: гибридный поиск, оценка качества, Docker, CI и наблюдаемость.
 
 ---
 
-### 🏆 Хакатоны
+### Хакатоны
 
 | Хакатон | Проект | Репозиторий | Результат |
 | :-- | :-- | :-- | :-- |
@@ -21,7 +21,7 @@
 
 ---
 
-### 🚀 Избранные проекты
+### Избранные проекты
 
 | Проект | Что делает |
 | :-- | :-- |
@@ -37,7 +37,7 @@
 
 ---
 
-### 🛠 Технологический стек
+### Технологический стек
 
 <div align="center">
   <sub>МОИ ИНСТРУМЕНТЫ</sub><br /><br />
@@ -108,7 +108,7 @@
 
 ---
 
-### 📊 Статистика
+### Статистика
 
 <p align="left">
   <img width="430" src="https://github-readme-stats.vercel.app/api?username=kostIT13&show_icons=true&count_private=true&hide_rank=true&theme=radical&bg_color=0d1117" alt="GitHub stats" />
